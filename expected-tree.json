@@ -1,0 +1,436 @@
+{
+  "generated_at": "2026-12-18T18:03:00.835849+00:00",
+  "packages": {
+    "abseil-cpp": {
+      "dependencies": [
+        "bazel_skylib",
+        "platforms",
+        "rules_cc"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "dev",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "note": "transitive via googletest 1.15.2 only",
+        "registry": "https://bcr.bazel.build",
+        "repoName": "com_google_absl",
+        "type": "registry",
+        "versionConstraint": ">=20240116.2"
+      },
+      "version": "20240116.2"
+    },
+    "bazel_features": {
+      "dependencies": [
+        "bazel_skylib"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "note": "transitive; lowest version asked by rules_python 1.0.0, MVS may raise",
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": ">=1.9.1"
+      },
+      "version": "1.9.1"
+    },
+    "bazel_skylib": {
+      "dependencies": [
+        "platforms"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": "1.7.1"
+      },
+      "version": "1.7.1"
+    },
+    "checker-qual": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "org.checkerframework:checker-qual:3.43.0",
+        "declaredDirectly": false,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "org.checkerframework",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central"
+      },
+      "version": "3.43.0"
+    },
+    "commons-lang3": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "org.apache.commons:commons-lang3:3.17.0",
+        "declaredDirectly": true,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "org.apache.commons",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central",
+        "versionConstraint": "3.17.0"
+      },
+      "version": "3.17.0"
+    },
+    "error_prone_annotations": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "com.google.errorprone:error_prone_annotations:2.28.0",
+        "declaredDirectly": false,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "com.google.errorprone",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central"
+      },
+      "version": "2.28.0"
+    },
+    "failureaccess": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "com.google.guava:failureaccess:1.0.2",
+        "declaredDirectly": false,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "com.google.guava",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central"
+      },
+      "version": "1.0.2"
+    },
+    "googletest": {
+      "dependencies": [
+        "abseil-cpp",
+        "platforms",
+        "re2",
+        "rules_cc"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "dev",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "note": "bazel_dep(dev_dependency=True)",
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": "1.15.2"
+      },
+      "version": "1.15.2"
+    },
+    "guava": {
+      "dependencies": [
+        "checker-qual",
+        "error_prone_annotations",
+        "failureaccess",
+        "j2objc-annotations",
+        "jsr305",
+        "listenablefuture"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "com.google.guava:guava:33.3.1-jre",
+        "declaredDirectly": true,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "com.google.guava",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central",
+        "versionConstraint": "33.3.1-jre"
+      },
+      "version": "33.3.1-jre"
+    },
+    "j2objc-annotations": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "com.google.j2objc:j2objc-annotations:3.0.0",
+        "declaredDirectly": false,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "com.google.j2objc",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central"
+      },
+      "version": "3.0.0"
+    },
+    "jsr305": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+        "declaredDirectly": false,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "com.google.code.findbugs",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central"
+      },
+      "version": "3.0.2"
+    },
+    "listenablefuture": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "coordinate": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+        "declaredDirectly": false,
+        "extension": "@rules_jvm_external//:extensions.bzl%maven",
+        "extensionTag": "maven.install",
+        "generatedBy": "module_extension",
+        "groupId": "com.google.guava",
+        "registry": "https://repo1.maven.org/maven2",
+        "repo": "maven",
+        "type": "maven-central"
+      },
+      "version": "9999.0-empty-to-avoid-conflict-with-guava"
+    },
+    "platforms": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": "0.0.10"
+      },
+      "version": "0.0.10"
+    },
+    "re2": {
+      "dependencies": [
+        "abseil-cpp"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "dev",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "note": "transitive via googletest 1.15.2 only",
+        "registry": "https://bcr.bazel.build",
+        "repoName": "com_googlesource_code_re2",
+        "type": "registry",
+        "versionConstraint": ">=2024-07-02"
+      },
+      "version": "2024-07-02"
+    },
+    "rules_cc": {
+      "dependencies": [
+        "platforms"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "note": "transitive; lowest version asked by rules_python 1.0.0 / googletest 1.15.2, MVS may raise",
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": ">=0.0.9"
+      },
+      "version": "0.0.9"
+    },
+    "rules_jvm_external": {
+      "dependencies": [
+        "bazel_skylib",
+        "rules_license"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": "6.6"
+      },
+      "version": "6.6"
+    },
+    "rules_license": {
+      "dependencies": [],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "note": "transitive via rules_jvm_external 6.6",
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": ">=0.0.7"
+      },
+      "version": "0.0.7"
+    },
+    "rules_python": {
+      "dependencies": [
+        "bazel_features",
+        "bazel_skylib",
+        "platforms",
+        "rules_cc"
+      ],
+      "editable": false,
+      "extras_activating_this": [],
+      "group": "main",
+      "hashes": [],
+      "marker": null,
+      "optional": false,
+      "python_versions": "",
+      "source": "registry",
+      "source_detail": {
+        "registry": "https://bcr.bazel.build",
+        "type": "registry",
+        "versionConstraint": "1.0.0"
+      },
+      "version": "1.0.0"
+    }
+  },
+  "pm": "bzlmod",
+  "pm_version_tested": "6.0",
+  "project_metadata": {
+    "extras": {},
+    "groups": [
+      "main",
+      "dev"
+    ],
+    "optional_groups": [],
+    "python_constraint": ""
+  },
+  "root": {
+    "dependencies": [
+      "bazel_skylib",
+      "commons-lang3",
+      "googletest",
+      "guava",
+      "platforms",
+      "rules_jvm_external",
+      "rules_python"
+    ],
+    "name": "probe_extension_graph",
+    "version": "0.1.0"
+  },
+  "schema_version": "1.0",
+  "source_file": "/opt/qa-detection-agents/output/_call-b2cf63fe7ff9/bzlmod/module-extension-graph-mutations-20261218-180131/MODULE.bazel",
+  "warnings": [
+    "Expected tree encodes Bazel's true bzlmod resolution (ground truth), not what Mend is expected to report. Mend's documented Bazel resolver parses only WORKSPACE/WORKSPACE.bazel; this project has no WORKSPACE, so Mend may detect nothing.",
+    "pm_version_under_test is bazel 9.4.0 (.bazelversion); recorded here because the schema_version stays 1.0 (not a paired version-variation probe). --inject_module is deliberately not used and no .bazelrc exists, so the graph has no injected modules.",
+    "No MODULE.bazel.lock exists; versions are derived from BCR module metadata knowledge and MVS, not a lockfile. Transitive module versions are the minimums requested by the declaring modules; real resolution may select higher versions.",
+    "Uncertain transitive edges (not verified against the BCR, omitted): platforms 0.0.10 -> rules_license; rules_python 1.0.0 -> rules_proto/protobuf; rules_jvm_external 6.6 -> rules_java and others; re2 -> platforms/rules_cc; bazel_tools/builtin modules. Included edges whose version or existence is moderately confident: rules_jvm_external -> rules_license 0.0.7, googletest -> re2 2024-07-02 / abseil-cpp 20240116.2.",
+    "Maven packages (guava, commons-lang3 and guava's transitive artifacts) are generated by the rules_jvm_external maven extension at load time, not bazel_dep entries. Keyed by artifactId with groupId in source_detail. Guava 33.3.1-jre transitive artifact versions (failureaccess 1.0.2, listenablefuture 9999.0-empty-to-avoid-conflict-with-guava, jsr305 3.0.2, checker-qual 3.43.0, error_prone_annotations 2.28.0, j2objc-annotations 3.0.0) come from recollection of the guava POM and were not checked.",
+    "Maven artifacts are modeled as direct dependencies of the root because the root module's maven.install tag declares them (use_repo(maven, 'maven')); rules_jvm_external is the extension provider but not their parent.",
+    "rules_python 1.0.0 internal_deps extension repos (pip tooling) and the rules_jvm_external maven_install.json / coursier tool artifacts are not modeled."
+  ]
+}
