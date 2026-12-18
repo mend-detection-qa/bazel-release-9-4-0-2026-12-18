@@ -1,0 +1,5 @@
+# Minimal target so the package is valid.
+filegroup(
+    name = "probe",
+    srcs = ["MODULE.bazel"],
+)
