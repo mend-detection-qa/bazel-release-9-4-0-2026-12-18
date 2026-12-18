@@ -1,0 +1,21 @@
+module(
+    name = "probe_extension_graph",
+    version = "0.1.0",
+    bazel_compatibility = [">=9.4.0"],
+)
+
+bazel_dep(name = "bazel_skylib", version = "1.7.1")
+bazel_dep(name = "platforms", version = "0.0.10")
+bazel_dep(name = "rules_python", version = "1.0.0")
+bazel_dep(name = "rules_jvm_external", version = "6.6")
+bazel_dep(name = "googletest", version = "1.15.2", dev_dependency = True)
+
+maven = use_extension("@rules_jvm_external//:extensions.bzl", "maven")
+maven.install(
+    artifacts = [
+        "com.google.guava:guava:33.3.1-jre",
+        "org.apache.commons:commons-lang3:3.17.0",
+    ],
+    repositories = ["https://repo1.maven.org/maven2"],
+)
+use_repo(maven, "maven")
